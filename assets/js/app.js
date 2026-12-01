@@ -203,11 +203,12 @@
   }
 
   function renderBar() {
-    var n = selected ? 1 : 0;
-    var bar = $("#bar");
-    bar.classList.toggle("show", n > 0);
-    $("#barCount").textContent = n > 0 ? "1 tema dipilih" : "";
-    $("#copy").disabled = n === 0;
+    var it = selected ? bySlug[selected] : null;
+    $("#bar").classList.toggle("show", !!it);
+    $("#barCount").textContent = it ? "1 tema dipilih" : "";
+    if (it) {
+      $("#wa").href = WA_URL + "?text=" + encodeURIComponent(buildMessage(it));
+    }
   }
 
   function renderAll() {
@@ -283,48 +284,15 @@
       saveSelected();
       renderAll();
     });
-
-    $("#copy").addEventListener("click", function () {
-      var it = selected ? bySlug[selected] : null;
-      if (!it) return;
-      var text = "Pilihan tema undangan saya:\n\n" +
-        "1. " + it.nama + " (" + it.foto + ")\n   " + it.demo +
-        "\n\nMohon diproses, terima kasih.";
-      copyText(text).then(function (ok) {
-        toast(ok ? "Pilihan tersalin — tempel di WhatsApp admin" : "Gagal menyalin, coba lagi");
-      });
-    });
   }
 
-  function copyText(t) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(t).then(
-        function () { return true; },
-        function () { return legacyCopy(t); }
-      );
-    }
-    return Promise.resolve(legacyCopy(t));
-  }
-  function legacyCopy(t) {
-    var ta = document.createElement("textarea");
-    ta.value = t;
-    ta.setAttribute("readonly", "");
-    ta.style.cssText = "position:fixed;opacity:0";
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) {}
-    document.body.removeChild(ta);
-    return ok;
-  }
-
-  var toastTimer;
-  function toast(msg) {
-    var el = $("#toast");
-    el.textContent = msg;
-    el.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2600);
+  /* Pesan WhatsApp otomatis untuk tema terpilih */
+  var WA_URL = "https://wa.me/" + CONFIG.WHATSAPP;
+  function buildMessage(it) {
+    return "Pilihan tema undangan saya:\n\n" +
+      "1. " + it.nama + " (" + it.foto + ")\n" +
+      "Demo: " + it.demo +
+      "\n\nMohon diproses, terima kasih.";
   }
 
   /* ---------- sumber data ---------- */

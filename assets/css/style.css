@@ -442,27 +442,6 @@ a { color: var(--accent-dark); }
   .bar-actions .btn { flex: 1; }
 }
 
-/* ---------- toast ---------- */
-#toast {
-  position: fixed;
-  left: 50%;
-  bottom: 86px;
-  translate: -50% 20px;
-  background: #3d2f1e;
-  color: #fff;
-  padding: 11px 20px;
-  border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s, translate 0.25s;
-  z-index: 70;
-  max-width: calc(100% - 32px);
-  text-align: center;
-}
-#toast.show { opacity: 1; translate: -50% 0; }
-
 /* ---------- aksesibilitas ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

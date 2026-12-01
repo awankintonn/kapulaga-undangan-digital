@@ -13,6 +13,9 @@ window.KATALOG_CONFIG = {
   CACHE_KEY: "kapulaga.katalog.v1",
   PILIH_KEY: "kapulaga.pilihan.v2",
 
+  /* Nomor WhatsApp admin (format internasional tanpa +) */
+  WHATSAPP: "628112538789",
+
   /* Cache sheet dianggap segar selama (ms); setelah itu tetap dipakai
      namun dimuat ulang di belakang layar. */
   CACHE_TTL: 5 * 60 * 1000,
