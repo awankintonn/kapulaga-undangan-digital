@@ -5,8 +5,9 @@ window.KATALOG_CONFIG = {
   SHEET_CSV_URL:
     "https://docs.google.com/spreadsheets/d/1lk4cyhBG1xqZv3M2scGgWrDLjgIDEnEVc18etbgLTxM/gviz/tq?tqx=out:csv&sheet=Katalog",
 
-  /* Snapshot cadangan (dibuat oleh tools/build-katalog.mjs) */
-  SNAPSHOT: window.KATALOG_SNAPSHOT || [],
+  /* Snapshot cadangan (dibuat oleh tools/build-katalog.mjs).
+     Getter agar tetap terbaca berapa pun urutan pemuatan skrip. */
+  get SNAPSHOT() { return window.KATALOG_SNAPSHOT || []; },
 
   /* Kunci penyimpanan browser */
   CACHE_KEY: "kapulaga.katalog.v1",

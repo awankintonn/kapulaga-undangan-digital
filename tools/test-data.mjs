@@ -71,6 +71,25 @@ for (const f of ["assets/css/style.css", "assets/js/config.js", "assets/js/app.j
 const cfg = await read("assets/js/config.js");
 ok("Sheet ID terpasang di config", cfg.includes("1lk4cyhBG1xqZv3M2scGgWrDLjgIDEnEVc18etbgLTxM"));
 
+// 5) Getter snapshot harus tahan urutan skrip apa pun (bug lama: config
+//    dimuat sebelum data/katalog.js sehingga SNAPSHOT tersimpan kosong)
+{
+  const w = {};
+  new Function("window", cfg)(w);      // config dulu…
+  new Function("window", snapshot)(w); // …snapshot belakangan
+  ok("Config.SNAPSHOT terbaca walau config dimuat lebih dulu", w.KATALOG_CONFIG.SNAPSHOT.length === 103,
+    `dapat ${w.KATALOG_CONFIG.SNAPSHOT.length}`);
+  ok("Config.SNAPSHOT aktif = 99", w.KATALOG_CONFIG.SNAPSHOT.filter(s => String(s.aktif).trim().toUpperCase() !== "TIDAK").length === 99);
+}
+
+// 6) index.html: urutan skrip snapshot sebelum config
+{
+  const html = await read("index.html");
+  const iSnap = html.indexOf("data/katalog.js");
+  const iCfg = html.indexOf("assets/js/config.js");
+  ok("index.html memuat katalog.js sebelum config.js", iSnap >= 0 && iCfg >= 0 && iSnap < iCfg);
+}
+
 const failed = results.filter(r => !r.pass);
 for (const r of results) console.log(`${r.pass ? "PASS" : "GAGAL"}  ${r.name}${r.pass ? "" : "  -> " + r.detail}`);
 console.log(failed.length ? `\n${failed.length} uji GAGAL` : "\nSemua uji lulus ✔");
