@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Preview tidak tersedia">
+  <rect width="300" height="300" fill="#f3ead9"/>
+  <g fill="none" stroke="#c9ae7e" stroke-width="3" opacity="0.75">
+    <path d="M150 96c-26 19-42 45-42 74 0 32 21 57 42 72 21-15 42-40 42-72 0-29-16-55-42-74Z"/>
+    <path d="M150 108v118"/>
+    <path d="M150 132c-10 8-17 18-17 30M150 132c10 8 17 18 17 30M150 168c-10 8-17 18-17 30M150 168c10 8 17 18 17 30"/>
+  </g>
+  <text x="150" y="286" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#a5844c">Kapulaga Planner</text>
+</svg>

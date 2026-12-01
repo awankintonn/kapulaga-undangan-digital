@@ -1,0 +1,18 @@
+{
+  "dibuat": "2026-12-01T03:47:30.749Z",
+  "total": 103,
+  "aktif": 99,
+  "bonus": 4,
+  "perGaya": {
+    "Minimalist Elegant": 6,
+    "Minimalist Aesthetic": 6,
+    "Vintage": 75,
+    "Minimalist": 3,
+    "Islamic Motion": 5,
+    "Syar'i": 8
+  },
+  "gambarGagal": [],
+  "perbaikanTautan": [
+    "Ethereal Bloom: /minimalist-aesthetic-03 -> /vintage-ethereal-bloom-foto"
+  ]
+}
