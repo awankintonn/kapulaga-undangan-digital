@@ -99,9 +99,11 @@ CSV ke Google Sheet** (bagian 1) agar sheet ikut terbarui.
 
 ## 7. Memasang situs (hosting)
 
-Situs sudah online di **GitHub Pages**:
+Situs sudah online di **GitHub Pages** dengan domain sendiri:
 
-> https://awankintonn.github.io/kapulaga-undangan-digital/
+> https://invitation.kapulagaplanner.my.id
+
+Alamat cadangan: https://awankintonn.github.io/kapulaga-undangan-digital/
 
 **Alur kerja update berkas situs** (untuk perubahan kode/tampilan — *bukan* untuk data tema):
 

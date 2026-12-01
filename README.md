@@ -30,7 +30,12 @@ pengambilan Google Sheet tidak diblokir browser.
 
 ## Deploy
 
-Situs live di GitHub Pages: **https://awankintonn.github.io/kapulaga-undangan-digital/**
+Situs live di GitHub Pages dengan domain sendiri:
+
+> **https://invitation.kapulagaplanner.my.id**
+
+URL lama (masih jalan): https://awankintonn.github.io/kapulaga-undangan-digital/ —
+otomatis dialihkan ke domain utama selama `CNAME` ada di repo.
 
 Push ke branch `main` → GitHub Pages membangun ulang otomatis (±1–2 menit).
 
