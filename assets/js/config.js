@@ -11,7 +11,7 @@ window.KATALOG_CONFIG = {
 
   /* Kunci penyimpanan browser */
   CACHE_KEY: "kapulaga.katalog.v1",
-  PILIH_KEY: "kapulaga.pilihan.v1",
+  PILIH_KEY: "kapulaga.pilihan.v2",
 
   /* Cache sheet dianggap segar selama (ms); setelah itu tetap dipakai
      namun dimuat ulang di belakang layar. */

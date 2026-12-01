@@ -117,17 +117,20 @@
 
   /* ---------- state ---------- */
   var state = { q: "", gaya: "Semua", foto: "Semua" };
-  var selected = {};
+  var selected = null; // slug tema terpilih (klien hanya boleh memilih satu)
   var items = [];
   var bySlug = {};
 
-  try { selected = JSON.parse(store(CONFIG.PILIH_KEY) || "{}") || {}; } catch (e) { selected = {}; }
+  try {
+    var saved = JSON.parse(store(CONFIG.PILIH_KEY) || "null");
+    selected = typeof saved === "string" ? saved : null;
+  } catch (e) { selected = null; }
 
   function saveSelected() { store(CONFIG.PILIHK_KEY, JSON.stringify(selected)); }
 
   /* ---------- render ---------- */
   function cardHTML(it) {
-    var isSel = !!selected[it.slug];
+    var isSel = selected === it.slug;
     var img = lightImg(it.gambar) || PLACEHOLDER;
     return (
       '<article class="card' + (isSel ? " selected" : "") + '" data-slug="' + esc(it.slug) + '">' +
@@ -200,10 +203,10 @@
   }
 
   function renderBar() {
-    var n = Object.keys(selected).length;
+    var n = selected ? 1 : 0;
     var bar = $("#bar");
     bar.classList.toggle("show", n > 0);
-    $("#barCount").textContent = n + " tema dipilih";
+    $("#barCount").textContent = n > 0 ? "1 tema dipilih" : "";
     $("#copy").disabled = n === 0;
   }
 
@@ -243,13 +246,29 @@
       if (!b) return;
       var card = b.closest(".card");
       var slug = card.getAttribute("data-slug");
-      if (selected[slug]) { delete selected[slug]; } else { selected[slug] = 1; }
+
+      function setUI(el, on) {
+        if (!el) return;
+        el.classList.toggle("selected", on);
+        var btn = el.querySelector(".pick");
+        if (btn) {
+          btn.classList.toggle("on", on);
+          btn.setAttribute("aria-pressed", on ? "true" : "false");
+          btn.innerHTML = on ? "&#10003; Dipilih" : "Pilih";
+        }
+      }
+
+      // Lepas pilihan sebelumnya (kartu lain yang sedang tampil)
+      if (selected && selected !== slug) {
+        Array.prototype.forEach.call(
+          $("#grid").querySelectorAll(".card.selected"),
+          function (el) { setUI(el, false); }
+        );
+      }
+
+      if (selected === slug) { selected = null; setUI(card, false); }
+      else { selected = slug; setUI(card, true); }
       saveSelected();
-      var on = !!selected[slug];
-      card.classList.toggle("selected", on);
-      b.classList.toggle("on", on);
-      b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.innerHTML = on ? "&#10003; Dipilih" : "Pilih";
       renderBar();
     });
 
@@ -260,22 +279,19 @@
     });
 
     $("#clear").addEventListener("click", function () {
-      selected = {};
+      selected = null;
       saveSelected();
       renderAll();
     });
 
     $("#copy").addEventListener("click", function () {
-      var slugs = Object.keys(selected);
-      var picked = slugs.map(function (s) { return bySlug[s]; }).filter(Boolean)
-        .sort(function (a, b) { return a.urutan - b.urutan; });
-      if (!picked.length) return;
-      var lines = picked.map(function (it, i) {
-        return (i + 1) + ". " + it.nama + " (" + it.foto + ")\n   " + it.demo;
-      });
-      var text = "Pilihan tema undangan saya:\n\n" + lines.join("\n\n") + "\n\nMohon diproses, terima kasih.";
+      var it = selected ? bySlug[selected] : null;
+      if (!it) return;
+      var text = "Pilihan tema undangan saya:\n\n" +
+        "1. " + it.nama + " (" + it.foto + ")\n   " + it.demo +
+        "\n\nMohon diproses, terima kasih.";
       copyText(text).then(function (ok) {
-        toast(ok ? "Daftar pilihan tersalin — tempel di WhatsApp admin" : "Gagal menyalin, coba lagi");
+        toast(ok ? "Pilihan tersalin — tempel di WhatsApp admin" : "Gagal menyalin, coba lagi");
       });
     });
   }
@@ -318,7 +334,6 @@
     items.forEach(function (i, idx) { if (i.urutan == null || isNaN(i.urutan)) i.urutan = idx + 1; });
     bySlug = {};
     items.forEach(function (i) { bySlug[i.slug] = i; });
-    $("#stat").textContent = items.length + " tema siap pilih · " + gayaList().length + " gaya · dengan & tanpa foto";
     $("#sumber").textContent = label;
     renderAll();
   }

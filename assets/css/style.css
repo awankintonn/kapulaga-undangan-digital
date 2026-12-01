@@ -125,7 +125,6 @@ a { color: var(--accent-dark); }
   margin: 0 0 16px;
 }
 .motto strong { color: var(--accent-dark); font-style: normal; letter-spacing: 0.04em; }
-.hero-meta { color: var(--muted); font-size: 0.95rem; margin: 0; }
 
 /* ---------- toolbar ---------- */
 .toolbar {
