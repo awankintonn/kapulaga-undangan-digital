@@ -30,8 +30,9 @@ pengambilan Google Sheet tidak diblokir browser.
 
 ## Deploy
 
-- **Netlify Drop**: seret folder proyek ke https://app.netlify.com/drop
-- **GitHub Pages**: push repo → Settings → Pages → deploy from branch
+Situs live di GitHub Pages: **https://awankintonn.github.io/kapulaga-undangan-digital/**
+
+Push ke branch `main` → GitHub Pages membangun ulang otomatis (±1–2 menit).
 
 ## Update tema
 

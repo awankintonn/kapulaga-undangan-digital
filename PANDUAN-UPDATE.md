@@ -99,22 +99,27 @@ CSV ke Google Sheet** (bagian 1) agar sheet ikut terbarui.
 
 ## 7. Memasang situs (hosting)
 
-**Cara termudah — Netlify Drop (gratis):**
+Situs sudah online di **GitHub Pages**:
 
-1. Buka `https://app.netlify.com/drop` (perlu akun gratis).
-2. Seret **seluruh folder proyek** ke halaman itu.
-3. Situs langsung online dengan URL `namarandom.netlify.app` — bisa diganti
-   (*Site settings → Change site name*), mis. `katalog-kapulaga.netlify.app`.
+> https://awankintonn.github.io/kapulaga-undangan-digital/
 
-**Alternatif — GitHub Pages:**
+**Alur kerja update berkas situs** (untuk perubahan kode/tampilan — *bukan* untuk data tema):
 
-1. Buat repo, unggah semua file.
-2. *Settings → Pages → Deploy from branch* → pilih `main` / root.
+1. Ubah berkas di folder proyek.
+2. Di dalam folder proyek, jalankan:
+   ```
+   git add -A
+   git commit -m "keterangan perubahan"
+   git push
+   ```
+3. GitHub Pages membangun ulang otomatis (±1–2 menit), lalu situs ikut berubah.
 
+> Data tema **tidak perlu** alur di atas — cukup edit Google Sheet (bagian 3–5).
+>
 > Catatan: preview dengan membuka file `index.html` langsung dari folder (double-click,
 > `file://`) dapat memblokir pengambilan Google Sheet karena aturan keamanan browser —
-> snapshot cadangan tetap tampil. Untuk hasil penuh, gunakan hosting atau server lokal
-> (`npx serve` / ekstensi *Live Server*).
+> snapshot cadangan tetap tampil. Untuk hasil penuh, gunakan server lokal
+> (`node tools/serve.mjs` / ekstensi *Live Server*).
 
 ## 8. Melihat hasil sebelum online
 
