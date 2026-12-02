@@ -2,6 +2,16 @@
 // Dipakai situs bila Google Sheet tidak dapat dibaca.
 window.KATALOG_SNAPSHOT = [
   {
+    "slug": "minimalist-video-01",
+    "nama": "Minimalist Video 01",
+    "gaya": "Minimalist Video",
+    "foto": "Dengan Foto",
+    "gambar": "https://invitation.kapulagaplanner.my.id/assets/img/minimalist-video-01.jpg",
+    "demo": "https://dina-fikri.velolu.com/chandra-muhammad-adhystha-1d6294ff",
+    "aktif": "YA",
+    "urutan": "1"
+  },
+  {
     "slug": "minimalist-elegant-01",
     "nama": "Minimalist Elegant 01",
     "gaya": "Minimalist Elegant",
@@ -9,7 +19,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-01-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-01/",
     "aktif": "YA",
-    "urutan": 1
+    "urutan": "2"
   },
   {
     "slug": "minimalist-elegant-02",
@@ -19,7 +29,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-02-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-02/",
     "aktif": "YA",
-    "urutan": 2
+    "urutan": "3"
   },
   {
     "slug": "minimalist-elegant-03",
@@ -29,7 +39,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-03-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-03/",
     "aktif": "YA",
-    "urutan": 3
+    "urutan": "4"
   },
   {
     "slug": "minimalist-elegant-04",
@@ -39,7 +49,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-04-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-04/",
     "aktif": "YA",
-    "urutan": 4
+    "urutan": "5"
   },
   {
     "slug": "minimalist-elegant-05",
@@ -49,7 +59,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-05-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-05/",
     "aktif": "YA",
-    "urutan": 5
+    "urutan": "6"
   },
   {
     "slug": "minimalist-elegant-06",
@@ -59,7 +69,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-elegant-06-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-elegant-06/",
     "aktif": "YA",
-    "urutan": 6
+    "urutan": "7"
   },
   {
     "slug": "minimalist-aesthetic-01",
@@ -69,7 +79,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-01-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-01/",
     "aktif": "YA",
-    "urutan": 7
+    "urutan": "8"
   },
   {
     "slug": "minimalist-aesthetic-02",
@@ -79,7 +89,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-02-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-02/",
     "aktif": "YA",
-    "urutan": 8
+    "urutan": "9"
   },
   {
     "slug": "minimalist-aesthetic-03",
@@ -89,7 +99,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-03-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-03/",
     "aktif": "YA",
-    "urutan": 9
+    "urutan": "10"
   },
   {
     "slug": "minimalist-aesthetic-04",
@@ -99,7 +109,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-04-1-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-04/",
     "aktif": "YA",
-    "urutan": 10
+    "urutan": "11"
   },
   {
     "slug": "minimalist-aesthetic-05",
@@ -109,7 +119,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-05-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-05/",
     "aktif": "YA",
-    "urutan": 11
+    "urutan": "12"
   },
   {
     "slug": "minimalist-aesthetic-06",
@@ -119,7 +129,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-aesthetic-06-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-aesthetic-06/",
     "aktif": "YA",
-    "urutan": 12
+    "urutan": "13"
   },
   {
     "slug": "vintage-luminous-gate-foto",
@@ -129,7 +139,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/gate-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-luminous-gate-foto/",
     "aktif": "YA",
-    "urutan": 13
+    "urutan": "14"
   },
   {
     "slug": "vintage-burgundy-royale-foto",
@@ -139,7 +149,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/burgundy-royale-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-burgundy-royale-foto/",
     "aktif": "YA",
-    "urutan": 14
+    "urutan": "15"
   },
   {
     "slug": "vintage-ethereal-bloom-foto",
@@ -149,7 +159,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/ethereal-bloom-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-ethereal-bloom-foto/",
     "aktif": "YA",
-    "urutan": 15
+    "urutan": "16"
   },
   {
     "slug": "vintage-elysian-court-foto",
@@ -159,7 +169,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/elysian-court-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-elysian-court-foto/",
     "aktif": "YA",
-    "urutan": 16
+    "urutan": "17"
   },
   {
     "slug": "vintage-ocean-vows-foto",
@@ -169,7 +179,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/ocean-vows-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-ocean-vows-foto/",
     "aktif": "YA",
-    "urutan": 17
+    "urutan": "18"
   },
   {
     "slug": "vintage-golden-riviera-foto",
@@ -179,7 +189,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/golden-riviera-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-golden-riviera-foto/",
     "aktif": "YA",
-    "urutan": 18
+    "urutan": "19"
   },
   {
     "slug": "vintage-royal-garden-foto",
@@ -189,7 +199,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/royal-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-royal-garden-foto/",
     "aktif": "YA",
-    "urutan": 19
+    "urutan": "20"
   },
   {
     "slug": "vintage-fujiyama-blossom-foto",
@@ -199,7 +209,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/fujiyama-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-fujiyama-blossom-foto/",
     "aktif": "YA",
-    "urutan": 20
+    "urutan": "21"
   },
   {
     "slug": "vintage-forest-foto",
@@ -209,7 +219,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-forest-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-forest-foto/",
     "aktif": "YA",
-    "urutan": 21
+    "urutan": "22"
   },
   {
     "slug": "vintage-garden-foto",
@@ -219,7 +229,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-garden-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-garden-foto/",
     "aktif": "YA",
-    "urutan": 22
+    "urutan": "23"
   },
   {
     "slug": "vintage-fairytale-foto",
@@ -229,7 +239,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-fairytale-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-fairytale-foto/",
     "aktif": "YA",
-    "urutan": 23
+    "urutan": "24"
   },
   {
     "slug": "vintage-turki-foto",
@@ -239,7 +249,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-turki-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-turki-foto/",
     "aktif": "YA",
-    "urutan": 24
+    "urutan": "25"
   },
   {
     "slug": "vintage-korea-foto",
@@ -249,7 +259,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-korea-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-korea-foto/",
     "aktif": "YA",
-    "urutan": 25
+    "urutan": "26"
   },
   {
     "slug": "vintage-cina-foto",
@@ -259,7 +269,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-cina-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-cina-foto/",
     "aktif": "YA",
-    "urutan": 26
+    "urutan": "27"
   },
   {
     "slug": "vintage-eternal-moonlight-foto",
@@ -269,7 +279,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/eternal-moonlight-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-eternal-moonlight-foto/",
     "aktif": "YA",
-    "urutan": 27
+    "urutan": "28"
   },
   {
     "slug": "vintage-jawa-foto",
@@ -279,7 +289,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-jawa-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-foto/",
     "aktif": "YA",
-    "urutan": 28
+    "urutan": "29"
   },
   {
     "slug": "vintage-jawa-02-foto",
@@ -289,7 +299,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-02-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-02-foto/",
     "aktif": "YA",
-    "urutan": 29
+    "urutan": "30"
   },
   {
     "slug": "vintage-jawa-03-foto",
@@ -299,7 +309,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-03-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-03-foto/",
     "aktif": "YA",
-    "urutan": 30
+    "urutan": "31"
   },
   {
     "slug": "vintage-jawa-04-foto",
@@ -309,7 +319,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-04-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-04-foto/",
     "aktif": "YA",
-    "urutan": 31
+    "urutan": "32"
   },
   {
     "slug": "vintage-jawa-05-foto",
@@ -319,7 +329,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-05-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-05-foto/",
     "aktif": "YA",
-    "urutan": 32
+    "urutan": "33"
   },
   {
     "slug": "vintage-jawa-sunda-foto",
@@ -329,7 +339,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-x-sunda-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-sunda-foto/",
     "aktif": "YA",
-    "urutan": 33
+    "urutan": "34"
   },
   {
     "slug": "vintage-sunda-foto",
@@ -339,7 +349,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-sunda-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-sunda-foto/",
     "aktif": "YA",
-    "urutan": 34
+    "urutan": "35"
   },
   {
     "slug": "vintage-minang-foto",
@@ -349,7 +359,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-minang-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-minang-foto/",
     "aktif": "YA",
-    "urutan": 35
+    "urutan": "36"
   },
   {
     "slug": "vintage-minang-02-foto",
@@ -359,7 +369,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minang-02-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-minang-02-foto/",
     "aktif": "YA",
-    "urutan": 36
+    "urutan": "37"
   },
   {
     "slug": "vintage-batak-foto",
@@ -369,7 +379,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-batak-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-batak-foto/",
     "aktif": "YA",
-    "urutan": 37
+    "urutan": "38"
   },
   {
     "slug": "vintage-bali-foto",
@@ -379,7 +389,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-bali-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-bali-foto/",
     "aktif": "YA",
-    "urutan": 38
+    "urutan": "39"
   },
   {
     "slug": "vintage-bugis-foto",
@@ -389,7 +399,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-bugis-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-bugis-foto/",
     "aktif": "YA",
-    "urutan": 39
+    "urutan": "40"
   },
   {
     "slug": "vintage-palembang-foto",
@@ -399,7 +409,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-palembang-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-palembang-foto/",
     "aktif": "YA",
-    "urutan": 40
+    "urutan": "41"
   },
   {
     "slug": "vintage-palembang-02-foto",
@@ -409,7 +419,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/palembang-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-palembang-02-foto/",
     "aktif": "YA",
-    "urutan": 41
+    "urutan": "42"
   },
   {
     "slug": "vintage-betawi-foto",
@@ -419,7 +429,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/betawi-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-betawi-foto/",
     "aktif": "YA",
-    "urutan": 42
+    "urutan": "43"
   },
   {
     "slug": "vintage-banjar-foto",
@@ -429,7 +439,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/banjar-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-banjar-foto/",
     "aktif": "YA",
-    "urutan": 43
+    "urutan": "44"
   },
   {
     "slug": "vintage-dayak-foto",
@@ -439,7 +449,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/dayak-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-dayak-foto/",
     "aktif": "YA",
-    "urutan": 44
+    "urutan": "45"
   },
   {
     "slug": "vintage-melayu-foto",
@@ -449,7 +459,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/melayu-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-melayu-foto/",
     "aktif": "YA",
-    "urutan": 45
+    "urutan": "46"
   },
   {
     "slug": "vintage-green-altar-garden-foto",
@@ -459,7 +469,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/altar-garden-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-green-altar-garden-foto/",
     "aktif": "YA",
-    "urutan": 46
+    "urutan": "47"
   },
   {
     "slug": "vintage-blue-fountain-garden-foto",
@@ -469,7 +479,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/fountain-garden-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-blue-fountain-garden-foto/",
     "aktif": "YA",
-    "urutan": 47
+    "urutan": "48"
   },
   {
     "slug": "vintage-cream-mansion-garden-foto",
@@ -479,7 +489,27 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/mansion-garden-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-cream-mansion-garden-foto/",
     "aktif": "YA",
-    "urutan": 48
+    "urutan": "49"
+  },
+  {
+    "slug": "vintage-borobudur-foto",
+    "nama": "Vintage Borobudur",
+    "gaya": "Vintage",
+    "foto": "Dengan Foto",
+    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/borobudur-300x300.png",
+    "demo": "https://invite.leafitation.com/vintage-borobudur-foto/",
+    "aktif": "YA",
+    "urutan": "50"
+  },
+  {
+    "slug": "vintage-prambanan-foto",
+    "nama": "Vintage Prambanan",
+    "gaya": "Vintage",
+    "foto": "Dengan Foto",
+    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/prambanan-300x300.png",
+    "demo": "https://invite.leafitation.com/vintage-prambanan-foto/",
+    "aktif": "YA",
+    "urutan": "51"
   },
   {
     "slug": "vintage-luminous-gate-tanpa-foto",
@@ -489,7 +519,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/gate-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-luminous-gate-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 49
+    "urutan": "52"
   },
   {
     "slug": "vintage-burgundy-royale-tanpa-foto",
@@ -499,7 +529,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/burgundy-royale-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-burgundy-royale-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 50
+    "urutan": "53"
   },
   {
     "slug": "vintage-ethereal-bloom-tanpa-foto",
@@ -509,7 +539,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/ethereal-bloom-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-ethereal-bloom-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 51
+    "urutan": "54"
   },
   {
     "slug": "vintage-elysian-court-tanpa-foto",
@@ -519,7 +549,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/elysian-court-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-elysian-court-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 52
+    "urutan": "55"
   },
   {
     "slug": "vintage-ocean-vows-tanpa-foto",
@@ -529,7 +559,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/ocean-vows-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-ocean-vows-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 53
+    "urutan": "56"
   },
   {
     "slug": "vintage-golden-riviera-tanpa-foto",
@@ -539,7 +569,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/golden-riviera-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-golden-riviera-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 54
+    "urutan": "57"
   },
   {
     "slug": "vintage-royal-garden-tanpa-foto",
@@ -549,7 +579,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/royal-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-royal-garden-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 55
+    "urutan": "58"
   },
   {
     "slug": "vintage-fujiyama-blossom-tanpa-foto",
@@ -559,7 +589,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/fujiyama-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-fujiyama-blossom-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 56
+    "urutan": "59"
   },
   {
     "slug": "vintage-forest-tanpa-foto",
@@ -569,7 +599,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-forest-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-forest-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 57
+    "urutan": "60"
   },
   {
     "slug": "vintage-garden-tanpa-foto",
@@ -579,7 +609,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-garden-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-garden-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 58
+    "urutan": "61"
   },
   {
     "slug": "vintage-fairytale-tanpa-foto",
@@ -589,7 +619,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-fairytale-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-fairytale-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 59
+    "urutan": "62"
   },
   {
     "slug": "vintage-turki-tanpa-foto",
@@ -599,7 +629,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-turki-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-turki-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 60
+    "urutan": "63"
   },
   {
     "slug": "vintage-korea-tanpa-foto",
@@ -609,7 +639,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-korea-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-korea-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 61
+    "urutan": "64"
   },
   {
     "slug": "vintage-cina-tanpa-foto",
@@ -619,7 +649,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-cina-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-cina-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 62
+    "urutan": "65"
   },
   {
     "slug": "vintage-jawa-tanpa-foto",
@@ -629,7 +659,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-jawa-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 63
+    "urutan": "66"
   },
   {
     "slug": "vintage-jawa-02-tanpa-foto",
@@ -639,7 +669,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-02-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-02-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 64
+    "urutan": "67"
   },
   {
     "slug": "vintage-jawa-03-tanpa-foto",
@@ -649,7 +679,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-03-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-03-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 65
+    "urutan": "68"
   },
   {
     "slug": "vintage-jawa-04-tanpa-foto",
@@ -659,7 +689,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-04-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-04-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 66
+    "urutan": "69"
   },
   {
     "slug": "vintaga-jawa-05-tanpa-foto",
@@ -669,7 +699,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-05-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintaga-jawa-05-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 67
+    "urutan": "70"
   },
   {
     "slug": "vintage-jawa-sunda-tanpa-foto",
@@ -679,7 +709,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/jawa-x-sunda-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-jawa-sunda-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 68
+    "urutan": "71"
   },
   {
     "slug": "vintage-sunda-tanpa-foto",
@@ -689,7 +719,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-sunda-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-sunda-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 69
+    "urutan": "72"
   },
   {
     "slug": "vintage-minang-tanpa-foto",
@@ -699,7 +729,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-minang-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-minang-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 70
+    "urutan": "73"
   },
   {
     "slug": "vintage-minang-02-tanpa-foto",
@@ -709,7 +739,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minang-02-tanpa-foto-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-minang-02-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 71
+    "urutan": "74"
   },
   {
     "slug": "vintage-batak-tanpa-foto",
@@ -719,7 +749,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-batak-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-batak-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 72
+    "urutan": "75"
   },
   {
     "slug": "vintage-bugis-tanpa-foto",
@@ -729,7 +759,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-bugis-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-bugis-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 73
+    "urutan": "76"
   },
   {
     "slug": "vintage-bali-tanpa-foto",
@@ -739,7 +769,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-bali-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-bali-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 74
+    "urutan": "77"
   },
   {
     "slug": "vintage-palembang-tanpa-foto",
@@ -749,7 +779,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/vintage-palembang-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-palembang-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 75
+    "urutan": "78"
   },
   {
     "slug": "vintage-palembang-02-tanpa-foto",
@@ -759,7 +789,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/palembang-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-palembang-02-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 76
+    "urutan": "79"
   },
   {
     "slug": "vintage-betawi-tanpa-foto",
@@ -769,7 +799,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/betawi-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-betawi-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 77
+    "urutan": "80"
   },
   {
     "slug": "vintage-banjar-tanpa-foto",
@@ -779,7 +809,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/banjar-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-banjar-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 78
+    "urutan": "81"
   },
   {
     "slug": "vintage-dayak-tanpa-foto",
@@ -789,7 +819,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/dayak-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-dayak-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 79
+    "urutan": "82"
   },
   {
     "slug": "vintage-melayu-tanpa-foto",
@@ -799,7 +829,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/melayu-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-melayu-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 80
+    "urutan": "83"
   },
   {
     "slug": "vintage-green-altar-garden-tanpa-foto",
@@ -809,7 +839,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/altar-garden-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-green-altar-garden-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 81
+    "urutan": "84"
   },
   {
     "slug": "vintage-cream-mansion-garden-tanpa-foto",
@@ -819,7 +849,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/mansion-garden-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-cream-mansion-garden-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 82
+    "urutan": "85"
   },
   {
     "slug": "vintage-blue-fountain-garden-tanpa-foto",
@@ -829,7 +859,27 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/fountain-garden-tanpa-foto-min-300x300.png",
     "demo": "https://invite.leafitation.com/vintage-blue-fountain-garden-tanpa-foto/",
     "aktif": "YA",
-    "urutan": 83
+    "urutan": "86"
+  },
+  {
+    "slug": "vintage-borobudur-tanpa-foto",
+    "nama": "Vintage Borobudur Tanpa Foto",
+    "gaya": "Vintage",
+    "foto": "Tanpa Foto",
+    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/borobudur-tanpa-foto-300x300.png",
+    "demo": "https://invite.leafitation.com/vintage-borobudur-tanpa-foto/",
+    "aktif": "YA",
+    "urutan": "87"
+  },
+  {
+    "slug": "vintage-prambanan-tanpa-foto",
+    "nama": "Vintage Prambanan Tanpa Foto",
+    "gaya": "Vintage",
+    "foto": "Tanpa Foto",
+    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/prambanan-tanpa-foto-300x300.png",
+    "demo": "https://invite.leafitation.com/vintage-prambanan-tanpa-foto/",
+    "aktif": "YA",
+    "urutan": "88"
   },
   {
     "slug": "minimalist-tanpa-foto-01",
@@ -839,7 +889,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-tanpa-foto-01-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-tanpa-foto-01/",
     "aktif": "YA",
-    "urutan": 84
+    "urutan": "89"
   },
   {
     "slug": "minimalist-tanpa-foto-02",
@@ -849,7 +899,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-tanpa-foto-02-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-tanpa-foto-02/",
     "aktif": "YA",
-    "urutan": 85
+    "urutan": "90"
   },
   {
     "slug": "minimalist-tanpa-foto-03",
@@ -859,7 +909,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/minimalist-tanpa-foto-03-min-300x300.png",
     "demo": "https://invite.leafitation.com/minimalist-tanpa-foto-03/",
     "aktif": "YA",
-    "urutan": 86
+    "urutan": "91"
   },
   {
     "slug": "islamic-motion-01",
@@ -869,7 +919,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/islamic-motion-01-min-300x300.png",
     "demo": "https://invite.leafitation.com/islamic-motion-01/",
     "aktif": "YA",
-    "urutan": 87
+    "urutan": "92"
   },
   {
     "slug": "islamic-motion-02",
@@ -879,7 +929,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/islamic-motion-02-min-300x300.png",
     "demo": "https://invite.leafitation.com/islamic-motion-02/",
     "aktif": "YA",
-    "urutan": 88
+    "urutan": "93"
   },
   {
     "slug": "islamic-motion-03",
@@ -889,7 +939,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/islamic-motion-03-min-300x300.png",
     "demo": "https://invite.leafitation.com/islamic-motion-03/",
     "aktif": "YA",
-    "urutan": 89
+    "urutan": "94"
   },
   {
     "slug": "islamic-motion-04",
@@ -899,7 +949,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/islamic-motion-04-min-300x300.png",
     "demo": "https://invite.leafitation.com/islamic-motion-04/",
     "aktif": "YA",
-    "urutan": 90
+    "urutan": "95"
   },
   {
     "slug": "islamic-motion-05",
@@ -909,7 +959,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/islamic-motion-05-min-300x300.png",
     "demo": "https://invite.leafitation.com/islamic-motion-05/",
     "aktif": "YA",
-    "urutan": 91
+    "urutan": "96"
   },
   {
     "slug": "syari-01",
@@ -919,7 +969,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-01-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-01/",
     "aktif": "YA",
-    "urutan": 92
+    "urutan": "97"
   },
   {
     "slug": "syari-02",
@@ -929,7 +979,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-02-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-02/",
     "aktif": "YA",
-    "urutan": 93
+    "urutan": "98"
   },
   {
     "slug": "syari-03",
@@ -939,7 +989,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-03-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-03/",
     "aktif": "YA",
-    "urutan": 94
+    "urutan": "99"
   },
   {
     "slug": "syari-04",
@@ -949,7 +999,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-04-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-04/",
     "aktif": "YA",
-    "urutan": 95
+    "urutan": "100"
   },
   {
     "slug": "syari-05",
@@ -959,7 +1009,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-05-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-05/",
     "aktif": "YA",
-    "urutan": 96
+    "urutan": "101"
   },
   {
     "slug": "syari-06",
@@ -969,7 +1019,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-06-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-06/",
     "aktif": "YA",
-    "urutan": 97
+    "urutan": "102"
   },
   {
     "slug": "syari-07",
@@ -979,7 +1029,7 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-07-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-07/",
     "aktif": "YA",
-    "urutan": 98
+    "urutan": "103"
   },
   {
     "slug": "syari-08",
@@ -989,46 +1039,6 @@ window.KATALOG_SNAPSHOT = [
     "gambar": "https://leafitation.com/wp-content/uploads/2026/08/syari-08-min-300x300.png",
     "demo": "https://invite.leafitation.com/syari-08/",
     "aktif": "YA",
-    "urutan": 99
-  },
-  {
-    "slug": "vintage-borobudur-foto",
-    "nama": "Vintage Borobudur",
-    "gaya": "Vintage",
-    "foto": "Dengan Foto",
-    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/borobudur-300x300.png",
-    "demo": "https://invite.leafitation.com/vintage-borobudur-foto/",
-    "aktif": "TIDAK",
-    "urutan": 100
-  },
-  {
-    "slug": "vintage-borobudur-tanpa-foto",
-    "nama": "Vintage Borobudur Tanpa Foto",
-    "gaya": "Vintage",
-    "foto": "Tanpa Foto",
-    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/borobudur-tanpa-foto-300x300.png",
-    "demo": "https://invite.leafitation.com/vintage-borobudur-tanpa-foto/",
-    "aktif": "TIDAK",
-    "urutan": 101
-  },
-  {
-    "slug": "vintage-prambanan-foto",
-    "nama": "Vintage Prambanan",
-    "gaya": "Vintage",
-    "foto": "Dengan Foto",
-    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/prambanan-300x300.png",
-    "demo": "https://invite.leafitation.com/vintage-prambanan-foto/",
-    "aktif": "TIDAK",
-    "urutan": 102
-  },
-  {
-    "slug": "vintage-prambanan-tanpa-foto",
-    "nama": "Vintage Prambanan Tanpa Foto",
-    "gaya": "Vintage",
-    "foto": "Tanpa Foto",
-    "gambar": "https://leafitation.com/wp-content/uploads/2026/08/prambanan-tanpa-foto-300x300.png",
-    "demo": "https://invite.leafitation.com/vintage-prambanan-tanpa-foto/",
-    "aktif": "TIDAK",
-    "urutan": 103
+    "urutan": "104"
   }
 ];

@@ -14,6 +14,7 @@
     "Minimalist",
     "Islamic Motion",
     "Syar'i",
+    "Dengan Video",
   ];
 
   /* ---------- util ---------- */
@@ -37,7 +38,8 @@
     if (!u) return "";
     try {
       var url = new URL(u, location.href);
-      if (url.origin !== location.origin && !/wp-content\/uploads/.test(url.pathname)) return u;
+      /* Varian ringan hanya untuk unggahan WordPress; aset lokal dipakai apa adanya. */
+      if (!/wp-content\/uploads/.test(url.pathname)) return u;
       if (/-\d+x\d+\.[a-z]+$/i.test(url.pathname)) return u;
       url.pathname = url.pathname.replace(/(\.(png|jpe?g|webp))$/i, "-300x300$1");
       return url.href;
@@ -71,6 +73,7 @@
     if (l.indexOf("aesthetic") >= 0) return "Minimalist Aesthetic";
     if (l.indexOf("islamic") >= 0) return "Islamic Motion";
     if (l.indexOf("syar") >= 0) return "Syar'i";
+    if (l.indexOf("video") >= 0) return "Dengan Video";
     if (l.indexOf("vintage") >= 0) return "Vintage";
     if (l.indexOf("minimal") >= 0) return "Minimalist";
     return s;

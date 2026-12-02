@@ -18,8 +18,8 @@ Artinya: **setiap hari Anda cukup mengedit Google Sheet.** Tidak perlu menyentuh
 
 ## 1. Satu kali di awal: isi Sheet dengan data katalog
 
-File `data/katalog.csv` sudah berisi **103 baris** (99 tema aktif + 4 tema baru vendor
-yang sengaja disembunyikan, lihat bagian 4).
+File `data/katalog.csv` sudah berisi **104 baris** (99 tema aktif, 1 tema video, dan
+4 tema baru vendor yang sengaja disembunyikan — lihat bagian 4).
 
 1. Buka spreadsheet `Katalog Tema Kapulaga` di tab **Katalog**.
 2. Menu **File → Import → Upload** → pilih `data/katalog.csv`.
@@ -45,7 +45,7 @@ yang sengaja disembunyikan, lihat bagian 4).
 |---|---|---|
 | `slug` | ID unik tema, mis. `vintage-jawa-03` | Jangan duplikat. Dipakai untuk mengingat pilihan klien |
 | `nama` | Nama yang tampil, mis. `Vintage Jawa 03` | Bebas |
-| `gaya` | `Minimalist Elegant` / `Minimalist Aesthetic` / `Vintage` / `Minimalist` / `Islamic Motion` / `Syar'i` | Menentukan tab filter. Tulisan lain otomatis jadi tab baru |
+| `gaya` | `Minimalist Elegant` / `Minimalist Aesthetic` / `Vintage` / `Minimalist` / `Islamic Motion` / `Syar'i` / `Dengan Video` | Menentukan tab filter. Tulisan lain otomatis jadi tab baru; tulisan yang mengandung kata "video" masuk tab **Dengan Video** |
 | `foto` | `Dengan Foto` atau `Tanpa Foto` | Kata "tanpa" → masuk filter Tanpa Foto |
 | `gambar` | URL gambar mockup | Klik kanan gambar di katalog vendor → *Copy image address* → tempel apa adanya. Situs otomatis memakai varian ringan `-300x300` bila tersedia |
 | `demo` | URL halaman demo, mis. `https://invite.leafitation.com/vintage-jawa-03-foto/` | Tombol **Demo** membuka ini |
@@ -66,6 +66,15 @@ Data lengkapnya sudah disiapkan dengan `aktif = TIDAK`.
 
 Tema Wisteria, Belle Jardin, dan Taman Sari **belum dimasukkan** karena halaman demonya
 belum ditemukan di server vendor. Tambahkan sendiri nanti bila sudah tersedia.
+
+### Tema video (vendor Velolu)
+
+**Minimalist Video 01** adalah tema dari vendor lain (`velolu.com`) yang masuk tab
+**Dengan Video**. Karena gambar mockup-nya bukan dari WordPress vendor, thumbnail
+disimpan di repo: `assets/img/minimalist-video-01.jpg` (800×800). URL `gambar` di Sheet
+mengarah ke `https://invitation.kapulagaplanner.my.id/assets/img/minimalist-video-01.jpg`,
+jadi jangan hapus berkas itu. Ganti thumbnail = timpa berkas dengan nama yang sama,
+lalu push.
 
 ## 5. Menambah tema baru (contoh)
 

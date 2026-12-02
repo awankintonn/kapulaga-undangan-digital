@@ -268,11 +268,27 @@ async function main() {
     }
   }
 
-  // Penomoran urutan final: 99 tema aktif dulu, lalu tema baru
-  const all = [...rows, ...extraRows.map((r, i) => ({ ...r, urutan: rows.length + i + 1 }))];
+  /* ---------------------------------------------------------------- */
+  /* 4. Baris manual vendor lain (selalu di urutan teratas)             */
+  /* ---------------------------------------------------------------- */
+  const MANUAL = [
+    {
+      slug: "minimalist-video-01",
+      nama: "Minimalist Video 01",
+      gaya: "Dengan Video",
+      foto: "Dengan Foto",
+      gambar:
+        "https://invitation.kapulagaplanner.my.id/assets/img/minimalist-video-01.jpg",
+      demo: "https://dina-fikri.velolu.com/chandra-muhammad-adhystha-1d6294ff",
+      aktif: "YA",
+    },
+  ];
+
+  // Penomoran urutan final: baris manual dulu, lalu tema aktif, lalu tema baru
+  const all = [...MANUAL, ...rows, ...extraRows].map((r, i) => ({ ...r, urutan: i + 1 }));
 
   /* ---------------------------------------------------------------- */
-  /* 4. Tulis berkas                                                   */
+  /* 5. Tulis berkas                                                   */
   /* ---------------------------------------------------------------- */
   await mkdir(path.join(ROOT, "data"), { recursive: true });
 
