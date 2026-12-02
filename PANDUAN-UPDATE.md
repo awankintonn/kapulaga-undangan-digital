@@ -69,12 +69,17 @@ belum ditemukan di server vendor. Tambahkan sendiri nanti bila sudah tersedia.
 
 ### Tema video (vendor Velolu)
 
-**Minimalist Video 01** adalah tema dari vendor lain (`velolu.com`) yang masuk tab
-**Dengan Video**. Karena gambar mockup-nya bukan dari WordPress vendor, thumbnail
-disimpan di repo: `assets/img/minimalist-video-01.jpg` (800×800). URL `gambar` di Sheet
-mengarah ke `https://invitation.kapulagaplanner.my.id/assets/img/minimalist-video-01.jpg`,
-jadi jangan hapus berkas itu. Ganti thumbnail = timpa berkas dengan nama yang sama,
-lalu push.
+**Minimalist Video 01** adalah tema dari vendor lain (`velolu.com`). Tema video dikenali
+dari kata "video" pada kolom `gaya`, `nama`, atau `slug`, lalu muncul di:
+
+- tab gaya **Dengan Video**, dan
+- filter media **Dengan Video** (di samping *Dengan Foto* / *Tanpa Foto*).
+
+Tema video **tidak** ikut terhitung pada filter *Dengan Foto* maupun *Tanpa Foto*.
+Karena gambar mockup-nya bukan dari WordPress vendor, thumbnail disimpan di repo:
+`assets/img/minimalist-video-01.jpg` (1500×1500). URL `gambar` di Sheet mengarah ke
+`https://invitation.kapulagaplanner.my.id/assets/img/minimalist-video-01.jpg`, jadi
+jangan hapus berkas itu. Ganti thumbnail = timpa berkas dengan nama yang sama, lalu push.
 
 ## 5. Menambah tema baru (contoh)
 

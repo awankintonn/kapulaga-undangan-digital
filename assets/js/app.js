@@ -78,6 +78,12 @@
     if (l.indexOf("minimal") >= 0) return "Minimalist";
     return s;
   }
+  function isVideo(it) {
+    return it.video === true || it.gaya === "Dengan Video";
+  }
+  function mediaOf(it) {
+    return isVideo(it) ? "Dengan Video" : it.foto;
+  }
   function isAktif(v) {
     var s = String(v || "").trim().toLowerCase();
     if (!s) return true;
@@ -104,10 +110,14 @@
       if (seen[slug]) continue;
       seen[slug] = 1;
       var urut = parseInt(get(cUrut), 10);
+      var nama = get(cNama) || slug;
+      var gayaRaw = get(cGaya);
       items.push({
         slug: slug,
-        nama: get(cNama) || slug,
-        gaya: normGaya(get(cGaya)),
+        nama: nama,
+        gaya: normGaya(gayaRaw),
+        /* Tema video dikenali dari kata "video" pada gaya/nama/slug. */
+        video: /video/i.test(gayaRaw + " " + nama + " " + slug),
         foto: /tanpa/i.test(get(cFoto)) ? "Tanpa Foto" : "Dengan Foto",
         gambar: get(cImg),
         demo: demo,
@@ -139,7 +149,7 @@
       '<article class="card' + (isSel ? " selected" : "") + '" data-slug="' + esc(it.slug) + '">' +
         '<div class="thumb">' +
           '<img loading="lazy" decoding="async" width="300" height="300" alt="Preview tema ' + esc(it.nama) + '" src="' + esc(img) + '"' + (it.gambar ? ' data-full="' + esc(it.gambar) + '"' : "") + ">" +
-          '<span class="badge">' + (it.foto === "Tanpa Foto" ? "Tanpa Foto" : "Dengan Foto") + "</span>" +
+          '<span class="badge">' + esc(mediaOf(it)) + "</span>" +
         "</div>" +
         '<div class="card-body">' +
           '<h3 class="card-title">' + esc(it.nama) + "</h3>" +
@@ -189,7 +199,11 @@
     var q = state.q.toLowerCase();
     return items.filter(function (it) {
       if (state.gaya !== "Semua" && it.gaya !== state.gaya) return false;
-      if (state.foto !== "Semua" && it.foto !== state.foto) return false;
+      if (state.foto === "Dengan Video") {
+        if (!isVideo(it)) return false;
+      } else if (state.foto !== "Semua") {
+        if (isVideo(it) || it.foto !== state.foto) return false;
+      }
       if (q && (it.nama + " " + it.slug).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
@@ -293,7 +307,7 @@
   var WA_URL = "https://wa.me/" + CONFIG.WHATSAPP;
   function buildMessage(it) {
     return "Pilihan tema undangan saya:\n\n" +
-      "1. " + it.nama + " (" + it.foto + ")\n" +
+      "1. " + it.nama + " (" + mediaOf(it) + ")\n" +
       "Demo: " + it.demo +
       "\n\nMohon diproses, terima kasih.";
   }

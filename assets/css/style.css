@@ -160,6 +160,7 @@ a { color: var(--accent-dark); }
 .seg {
   display: inline-flex;
   align-self: flex-start;
+  max-width: 100%;
   background: var(--accent-soft);
   border-radius: 999px;
   padding: 4px;
@@ -180,6 +181,16 @@ a { color: var(--accent-dark); }
   background: var(--surface);
   color: var(--ink);
   box-shadow: 0 1px 4px rgba(46, 36, 24, 0.15);
+}
+/* Empat pilihan tidak muat satu baris di layar ponsel: susun 2 x 2. */
+@media (max-width: 560px) {
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    border-radius: 16px;
+  }
+  .seg button { border-radius: 11px; }
 }
 
 .count { margin: 0; font-size: 0.88rem; color: var(--muted); }
